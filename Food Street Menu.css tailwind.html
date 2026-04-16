@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Food Street Menu</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      padding: 20px;
+    }
+
+    /* CONTAINER */
+    .menu {
+      display: flex;
+      flex-wrap: wrap; /* IMPORTANT */
+      gap: 20px;
+      justify-content: center;
+    }
+
+    /* ITEMS */
+    .item {
+      flex-basis: 250px; /* IMPORTANT */
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    /* ANIMATION */
+    .item:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2 style="text-align:center;">🍔 Food Street Menu</h2>
+
+  <!-- CONTAINER -->
+  <div class="menu">
+
+    <div class="item">🍔 Burger</div>
+    <div class="item">🍕 Pizza</div>
+    <div class="item">🍟 Fries</div>
+    <div class="item">🌭 Hot Dog</div>
+    <div class="item">🥤 Cold Drink</div>
+    <div class="item">🍗 Fried Chicken</div>
+    <div class="item">🌮 Tacos</div>
+    <div class="item">🍩 Donut</div>
+
+  </div>
+
+</body>
+</html>
